@@ -5,7 +5,7 @@ import subprocess #run cmd
 #window
 root=tk.Tk()
 root.title("DIR GUI")
-root.geometry("700x500")
+root.geometry("700x550")
 root.configure(bg="#1e1e1e")
 
 #label
